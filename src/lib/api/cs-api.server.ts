@@ -1,5 +1,5 @@
-import { PUBLIC_CS_API_URL } from '$env/static/public';
-import { CS_API_KEY } from '$env/static/private';
+import { env as publicEnv } from '$env/dynamic/public';
+import { env as privateEnv } from '$env/dynamic/private';
 import createClient from 'openapi-fetch';
 
 import type { paths } from '$lib/api/cs-api-types';
@@ -8,10 +8,10 @@ type Fetch = typeof globalThis.fetch;
 
 export const createServerCsApiClient = (fetch?: Fetch) => {
 	return createClient<paths>({
-		baseUrl: PUBLIC_CS_API_URL,
+		baseUrl: publicEnv.PUBLIC_CS_API_URL,
 		fetch,
 		headers: {
-			'Api-Key': CS_API_KEY
+			'Api-Key': privateEnv.CS_API_KEY
 		}
 	});
 };
