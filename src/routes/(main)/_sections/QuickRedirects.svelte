@@ -29,7 +29,7 @@
 			title: 'Grup WhatsApp',
 			description:
 				'Diskusi crypto berbasis syariat: tanya jawab, sharing insight, dan bertukar opini secara sehat.',
-			href: 'https://chat.whatsapp.com/EkyYn2gmXVN7tspbMvz6fx',
+			href: 'https://chat.whatsapp.com/BSWj1DcOStzLO7febGEVtq',
 			ctaText: 'Gabung WhatsApp',
 			icon: MessageCircle,
 			badgeText: 'Eksklusif',
