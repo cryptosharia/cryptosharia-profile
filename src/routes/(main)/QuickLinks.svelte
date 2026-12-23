@@ -23,7 +23,7 @@
 		{
 			label: 'WhatsApp Community',
 			icon: MessageCircleIcon,
-			href: 'https://chat.whatsapp.com/EkyYn2gmXVN7tspbMvz6fx',
+			href: 'https://chat.whatsapp.com/BSWj1DcOStzLO7febGEVtq',
 			color: 'bg-green-500 text-white'
 		},
 		{
